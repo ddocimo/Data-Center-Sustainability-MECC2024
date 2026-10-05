@@ -6,6 +6,8 @@ T. R. Jahan, A. S. Ouedraogo and D. J. Docimo, "A Study on Control Co-Design for
 
 The article PDF is freely available at: [https://doi.org/10.1016/j.ifacol.2025.01.037](https://doi.org/10.1016/j.ifacol.2025.01.037)
 
+The DOI for this repository: 10.5281/zenodo.23168985
+
 ## Notes
 
 - The function "runThis.m" permits editing of the plant and controller design variables, as well as relevant exogeneous input profiles. It will output relevant trajectories, such as the inputs, certain states, and power flows over time. It will also provide manufacturing-, operation-, and disposal-related sustainability metrics.
